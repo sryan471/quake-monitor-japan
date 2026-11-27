@@ -3,7 +3,7 @@
 A live map and feed of recent earthquakes in Japan, built on open data from the
 Japan Meteorological Agency (気象庁). English and Japanese.
 
-**Live site:** https://sryan471.github.io/quake-monitor-japan/
+**Live site:** https://ninja471.com/quake-monitor-japan/
 
 ## What it shows
 
